@@ -10,12 +10,24 @@ export interface NavItem {
   children?: NavChild[];
 }
 
+const rawSiteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://jm-201205.github.io/habitat_demo";
+
+const demoBaseUrl = (() => {
+  try {
+    const parsed = new URL(rawSiteUrl);
+    return `${parsed.origin}${parsed.pathname}`.replace(/\/+$/, "");
+  } catch {
+    return rawSiteUrl.replace(/\/+$/, "");
+  }
+})();
+
 export const SITE_CONFIG = {
   name: "Habitat for Humanity Zambia",
   shortName: "HFHZ",
   tagline: "Building Strength, Stability and Hope Through Shelter.",
   officialUrl: "https://habitatforhumanityzambia.org",
-  demoBaseUrl: "https://johnmfula.github.io/habitat-for-humanity-zambia-demo",
+  demoBaseUrl,
   vision: "A world where everyone has a decent place to live.",
   mission:
     "Seeking to put God’s love into action, Habitat for Humanity brings people together to build homes, communities and hope.",
