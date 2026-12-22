@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 68" role="img" aria-label="Habitat for Humanity Zambia">
+  <rect width="320" height="68" fill="none"/>
+  <!-- Architectural Roof & Community Mark -->
+  <g transform="translate(4, 8)">
+    <path d="M26 4L4 22h7v26h30V22h7L26 4z" fill="#005596"/>
+    <path d="M26 11L12 22.5V43h9V31h10v12h9V22.5L26 11z" fill="#ffffff"/>
+    <path d="M22 33h8v10h-8z" fill="#00AEEF"/>
+    <path d="M4 22L26 4l22 18" fill="none" stroke="#00AEEF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="52" cy="18" r="4" fill="#F37021"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="68" y="31" font-family="Manrope, Inter, Arial, sans-serif" font-size="19" font-weight="800" fill="#005596" letter-spacing="-0.4">
+    Habitat for Humanity
+  </text>
+  <text x="68" y="51" font-family="Manrope, Inter, Arial, sans-serif" font-size="14" font-weight="700" fill="#00AEEF" letter-spacing="2.2">
+    ZAMBIA
+  </text>
+</svg>

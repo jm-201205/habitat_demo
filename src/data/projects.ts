@@ -1,0 +1,165 @@
+import { ProjectRecord } from "@/types";
+
+/**
+ * Sample project records for platform demonstration.
+ * Note: Marked with isDemoRecord = true to distinguish demonstration entries from verified live HFHZ project registry data.
+ */
+export const PROJECTS: ProjectRecord[] = [
+  {
+    id: "PRJ-ZM-001",
+    slug: "kanyama-wash-kiosk-network",
+    title: "Kanyama Solar-Powered Water Kiosk Initiative (Demo Sample)",
+    province: "Lusaka Province",
+    district: "Lusaka",
+    community: "Kanyama Compound",
+    programmeSlug: "wash",
+    programmeCategory: "Water, Sanitation & Hygiene (WASH)",
+    status: "Ongoing",
+    startDate: "2025-03-01",
+    endDate: "2026-12-31",
+    description:
+      "Demonstration project record illustrating how HFHZ tracks solar-powered borehole and communal water kiosk deployments in partnership with local Water User Committees.",
+    outcomes: [
+      "Demonstrates tracking of clean water access points and household reach",
+      "Community Water User Committee governance and maintenance model",
+      "Hygiene promotion integrated with water point commissioning",
+    ],
+    impactIndicators: [
+      { label: "Target Kiosks", value: "3 (Demo)" },
+      { label: "Est. Household Reach", value: "1,200+ (Demo)" },
+    ],
+    image: "/images/wash-water.jpg",
+    imageAlt: "Community water pump installation in Zambia",
+    isDemoRecord: true,
+  },
+  {
+    id: "PRJ-ZM-002",
+    slug: "chilanga-vulnerable-group-housing",
+    title: "Chilanga Vulnerable Household Shelter Build (Demo Sample)",
+    province: "Lusaka Province",
+    district: "Chilanga",
+    community: "Mwembeshi Ward",
+    programmeSlug: "vulnerable-group-housing",
+    programmeCategory: "Vulnerable Group Housing",
+    status: "Ongoing",
+    startDate: "2025-05-15",
+    endDate: "2026-09-30",
+    description:
+      "Demonstration project record showcasing durable brick home construction for elderly caregivers and orphaned children, combined with home maintenance and estate planning training.",
+    outcomes: [
+      "Weather-resistant masonry homes with lockable doors and ventilated roofing",
+      "Local artisan skills engagement and sweat-equity participation",
+    ],
+    impactIndicators: [
+      { label: "Planned Homes", value: "12 Units (Demo)" },
+      { label: "Artisans Trained", value: "18 (Demo)" },
+    ],
+    image: "/images/hero-housing.jpg",
+    imageAlt: "Brick house construction in a Zambian community",
+    isDemoRecord: true,
+  },
+  {
+    id: "PRJ-ZM-003",
+    slug: "makululu-slum-upgrading-savings",
+    title: "Makululu Participatory Upgrading & Savings Groups (Demo Sample)",
+    province: "Central Province",
+    district: "Kabwe",
+    community: "Makululu Settlement",
+    programmeSlug: "housing-and-slum-upgrading",
+    programmeCategory: "Housing & Slum Upgrading",
+    status: "Completed",
+    startDate: "2024-02-01",
+    endDate: "2025-11-30",
+    description:
+      "Demonstration record illustrating settlement profiling, incremental home improvement coaching, and community savings group mobilisation in Kabwe.",
+    outcomes: [
+      "Community-led settlement action plan documented",
+      "Savings groups mobilised for incremental roof and floor upgrades",
+    ],
+    impactIndicators: [
+      { label: "Savings Groups", value: "8 Groups (Demo)" },
+      { label: "Households Reached", value: "160 (Demo)" },
+    ],
+    image: "/images/block-making.jpg",
+    imageAlt: "Concrete block production in Zambia",
+    isDemoRecord: true,
+  },
+  {
+    id: "PRJ-ZM-004",
+    slug: "ndola-chipulukusu-tenure-and-shelter",
+    title: "Chipulukusu Land Tenure & Resilient Housing (Demo Sample)",
+    province: "Copperbelt Province",
+    district: "Ndola",
+    community: "Chipulukusu",
+    programmeSlug: "land-rights-and-security",
+    programmeCategory: "Land Rights & Security",
+    status: "Ongoing",
+    startDate: "2025-07-01",
+    endDate: "2027-03-31",
+    description:
+      "Demonstration record illustrating legal literacy clinics, occupancy licence guidance, and flood-resilient housing retrofits in Ndola.",
+    outcomes: [
+      "Legal awareness workshops on women's property and inheritance rights",
+      "Technical guidance for raised foundations against seasonal flooding",
+    ],
+    impactIndicators: [
+      { label: "Clinics Held", value: "10 (Demo)" },
+      { label: "Participants", value: "340+ (Demo)" },
+    ],
+    image: "/images/construction-workers.jpg",
+    imageAlt: "Construction workers building resilient housing in Zambia",
+    isDemoRecord: true,
+  },
+  {
+    id: "PRJ-ZM-005",
+    slug: "chongwe-financial-literacy-cohort",
+    title: "Chongwe Digital Savings & Housing Micro-Finance (Demo Sample)",
+    province: "Lusaka Province",
+    district: "Chongwe",
+    community: "Chongwe Central",
+    programmeSlug: "savings-and-financial-literacy",
+    programmeCategory: "Savings & Financial Literacy",
+    status: "Planned",
+    startDate: "2026-04-01",
+    endDate: "2027-06-30",
+    description:
+      "Demonstration record showing how upcoming community savings cohorts and financial literacy workshops are planned and published in the project directory.",
+    outcomes: [
+      "Structured 12-month savings curriculum for incremental home building",
+      "Digital ledger pilot for group transparency",
+    ],
+    impactIndicators: [
+      { label: "Target Members", value: "250 (Demo)" },
+      { label: "Cohorts", value: "10 (Demo)" },
+    ],
+    image: "/images/block-making.jpg",
+    imageAlt: "Community construction materials in Chongwe",
+    isDemoRecord: true,
+  },
+  {
+    id: "PRJ-ZM-006",
+    slug: "lusaka-flood-resilience-drr",
+    title: "Lusaka Peri-Urban Flood Resilience Preparedness (Demo Sample)",
+    province: "Lusaka Province",
+    district: "Lusaka",
+    community: "Chazanga",
+    programmeSlug: "disaster-response",
+    programmeCategory: "Disaster Response & Preparedness",
+    status: "Completed",
+    startDate: "2024-09-01",
+    endDate: "2025-04-30",
+    description:
+      "Demonstration record showing seasonal disaster risk reduction training, raised plinth construction standards, and community drainage sensitisation.",
+    outcomes: [
+      "Community hazard maps created with local ward leaders",
+      "Artisan training on moisture barriers and storm-resistant roofing",
+    ],
+    impactIndicators: [
+      { label: "Volunteers Trained", value: "45 (Demo)" },
+      { label: "Workshops", value: "6 (Demo)" },
+    ],
+    image: "/images/hero-housing.jpg",
+    imageAlt: "Durable masonry home construction in Lusaka",
+    isDemoRecord: true,
+  },
+];
